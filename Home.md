@@ -1,7 +1,7 @@
 Welcome to the putian-ai-todo-list wiki!
 
-'''python
+```python
 
 print("Hello World")
 
-'''
+```
